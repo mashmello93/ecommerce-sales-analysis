@@ -1,0 +1,3 @@
+sales_month,transaction_amount,purchasing_customer_ids,total_orders,orders_per_customer,average_order_value,amount_mom_pct,customer_ids_mom_pct,frequency_mom_pct,order_value_mom_pct
+2024-12,278154.19,1358,1469,1.0817,189.35,,,,
+2025-01,224390.21,1321,1442,1.0916,155.61,-19.33,-2.72,0.91,-17.82

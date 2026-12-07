@@ -1,0 +1,23 @@
+# 系统临时文件
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+
+# 编辑器/IDE 配置
+.vscode/
+.idea/
+
+# Python（如有后续脚本）
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# 日志与临时产物
+*.log
+*.tmp
+
+# 原始数据不随仓库分发（复现请从 Kaggle 来源下载）
+data/
+*.csv
+!results/**/*.csv
